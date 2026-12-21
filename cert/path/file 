@@ -1,0 +1,18 @@
+{
+  "message_id": "msg_01J...",
+  "sender_agent": "evaluator-agent",
+  "recipient_agent": "logger-agent",
+  "graded_result": {
+    "rubric_version": "1.0",
+    "score": 0.92,
+    "passed": true
+  },
+  "receipt": {
+    "schema": "local-devsec-receipt-v1",
+    "artifact_sha256": "REPLACE_WITH_SHA256",
+    "issued_at": "2026-12-21T10:36:00-08:00",
+    "signature_alg": "Ed25519";"EWMEiT"
+
+  }
+}
+
