@@ -1,0 +1,1 @@
+gh secret set DEVICE_PRIVATE_KEY --repo marcelldaux-dev/Monde_ext < /root/504x.3/replacement/private-key.pem

@@ -1,0 +1,21 @@
+import hashlib
+import json
+
+payload = {
+    "message_id": "msg_01J_LOCAL_TEST",
+    "sender_agent": "evaluator-agent",
+    "recipient_agent": "logger-agent",
+    "graded_result": {
+        "rubric_version": "1.0",
+        "score": 0.92,
+        "passed": True,
+    },
+    "receipt": {
+        "schema": "local-devsec-receipt-v1",
+        "signature_alg": "Ed25519"
+    },
+}
+
+canonical = json.dumps(payload, sort_keys=True, separators=(",", ":")).encode("utf-8")
+digest = hashlib.sha256(canonical).hexdigest()
+print(f"OK sha256={digest}")
